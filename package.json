@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@ethersproject/providers": "^5.8.0",
+    "@uniswap/sdk": "^3.0.3",
+    "ethers": "^6.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
